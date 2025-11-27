@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Creative Portfolio</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="navbar">
+<div class="container">
+<div class="logo">Portfolio</div>
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<section id="home" class="hero">
+<div class="hero-content">
+<h1 class="glitch" data-text="Hello, I'm Gielo">Hello, I'm Gielo</h1>
+<p class="subtitle">BSIT Student at Caraga State University Cabadbaran Campus</p>
+<div class="hero-buttons">
+<a href="#projects" class="btn btn-primary">View My Work</a>
+<a href="#contact" class="btn btn-outline">Get In Touch</a>
+</div>
+</div>
+<div class="floating-shapes">
+<div class="shape shape1"></div>
+<div class="shape shape2"></div>
+<div class="shape shape3"></div>
+</div>
+</section>
+
+<section id="about" class="about">
+<div class="container">
+<h2 class="section-title">About Me</h2>
+<div class="about-content">
+<div class="about-text">
+<p>I'm a passionate developer and designer with a love for creating beautiful, functional websites and applications. With years of experience in web development, I bring ideas to life through clean code and creative design.</p>
+<p>My expertise includes modern web technologies, user interface design, and creating seamless user experiences.</p>
+<div class="skills">
+<span class="skill">HTML/CSS</span>
+<span class="skill">JavaScript</span>
+<span class="skill">React</span>
+<span class="skill">UI/UX Design</span>
+<span class="skill">Node.js</span>
+</div>
+</div>
+<div class="about-image">
+<div class="image-placeholder">
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<circle cx="100" cy="100" r="80" fill="#667eea"/>
+</svg>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="projects" class="projects">
+<div class="container">
+<h2 class="section-title">My Projects</h2>
+<div class="projects-grid">
+<div class="project-card">
+<div class="project-image">
+<div class="project-overlay">
+<a href="#" class="project-link">View Project</a>
+</div>
+</div>
+<div class="project-info">
+<h3>E-Commerce Platform</h3>
+<p>A modern online shopping experience with seamless checkout</p>
+<div class="project-tags">
+<span>React</span>
+<span>Node.js</span>
+</div>
+</div>
+</div>
+
+<div class="project-card">
+<div class="project-image">
+<div class="project-overlay">
+<a href="#" class="project-link">View Project</a>
+</div>
+</div>
+<div class="project-info">
+<h3>Portfolio Website</h3>
+<p>Creative portfolio design for a photographer</p>
+<div class="project-tags">
+<span>HTML/CSS</span>
+<span>JavaScript</span>
+</div>
+</div>
+</div>
+
+<div class="project-card">
+<div class="project-image">
+<div class="project-overlay">
+<a href="#" class="project-link">View Project</a>
+</div>
+</div>
+<div class="project-info">
+<h3>Task Management App</h3>
+<p>Intuitive task organizer with team collaboration</p>
+<div class="project-tags">
+<span>Vue.js</span>
+<span>Firebase</span>
+</div>
+</div>
+</div>
+
+<div class="project-card">
+<div class="project-image">
+<div class="project-overlay">
+<a href="#" class="project-link">View Project</a>
+</div>
+</div>
+<div class="project-info">
+<h3>Weather Dashboard</h3>
+<p>Real-time weather app with beautiful visualizations</p>
+<div class="project-tags">
+<span>React</span>
+<span>API</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="container">
+<h2 class="section-title">Get In Touch</h2>
+<div class="contact-content">
+<form class="contact-form">
+<div class="form-group">
+<input type="text" placeholder="Your Name" required>
+</div>
+<div class="form-group">
+<input type="email" placeholder="Your Email" required>
+</div>
+<div class="form-group">
+<textarea rows="5" placeholder="Your Message" required></textarea>
+</div>
+<button type="submit" class="btn btn-primary">Send Message</button>
+</form>
+<div class="contact-info">
+<div class="info-item">
+<h3>Email</h3>
+<p>hello@portfolio.com</p>
+</div>
+<div class="info-item">
+<h3>Phone</h3>
+<p>+1 234 567 8900</p>
+</div>
+<div class="info-item">
+<h3>Location</h3>
+<p>San Francisco, CA</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="footer">
+<div class="container">
+<p>&copy; 2024 Portfolio. All rights reserved.</p>
+</div>
+</footer>
+
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+color: #333;
+background: #0f0f1e;
+overflow-x: hidden;
+}
+
+.container {
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 20px;
+}
+
+.navbar {
+position: fixed;
+top: 0;
+width: 100%;
+background: rgba(15, 15, 30, 0.95);
+backdrop-filter: blur(10px);
+padding: 20px 0;
+z-index: 1000;
+border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar .container {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.logo {
+font-size: 40px;
+font-weight: bold;
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+}
+
+.nav-links {
+display: flex;
+list-style: none;
+gap: 30px;
+}
+
+.nav-links a {
+color: #fff;
+text-decoration: none;
+transition: color 0.3s;
+position: relative;
+}
+
+.nav-links a::after {
+content: '';
+position: absolute;
+bottom: -5px;
+left: 0;
+width: 0;
+height: 2px;
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+transition: width 0.3s;
+}
+
+.nav-links a:hover::after {
+width: 100%;
+}
+
+.hero {
+min-height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+position: relative;
+padding-top: 80px;
+background: linear-gradient(135deg, #0f0f1e 0%, #1a1a3e 100%);
+}
+
+.hero-content {
+text-align: center;
+z-index: 2;
+}
+
+.glitch {
+font-size: 72px;
+color: #fff;
+margin-bottom: 20px;
+font-weight: bold;
+animation: glitch 3s infinite;
+}
+
+@keyframes glitch {
+0%, 90%, 100% {
+transform: translate(0);
+}
+92% {
+transform: translate(-2px, 2px);
+}
+94% {
+transform: translate(2px, -2px);
+}
+}
+
+.subtitle {
+font-size: 24px;
+color: #a0a0c0;
+margin-bottom: 40px;
+}
+
+.hero-buttons {
+display: flex;
+gap: 20px;
+justify-content: center;
+}
+
+.btn {
+padding: 15px 35px;
+text-decoration: none;
+border-radius: 50px;
+transition: all 0.3s;
+font-weight: 600;
+display: inline-block;
+}
+
+.btn-primary {
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: #fff;
+border: none;
+}
+
+.btn-primary:hover {
+transform: translateY(-3px);
+box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+}
+
+.btn-outline {
+background: transparent;
+color: #fff;
+border: 2px solid #667eea;
+}
+
+.btn-outline:hover {
+background: #667eea;
+transform: translateY(-3px);
+}
+
+.floating-shapes {
+position: absolute;
+width: 100%;
+height: 100%;
+top: 0;
+left: 0;
+overflow: hidden;
+z-index: 1;
+}
+
+.shape {
+position: absolute;
+border-radius: 50%;
+filter: blur(60px);
+opacity: 0.3;
+animation: float 20s infinite;
+}
+
+.shape1 {
+width: 300px;
+height: 300px;
+background: #667eea;
+top: 20%;
+left: 10%;
+animation-delay: 0s;
+}
+
+.shape2 {
+width: 400px;
+height: 400px;
+background: #764ba2;
+bottom: 20%;
+right: 10%;
+animation-delay: 5s;
+}
+
+.shape3 {
+width: 250px;
+height: 250px;
+background: #f093fb;
+top: 60%;
+left: 50%;
+animation-delay: 10s;
+}
+
+@keyframes float {
+0%, 100% {
+transform: translate(0, 0);
+}
+33% {
+transform: translate(50px, 50px);
+}
+66% {
+transform: translate(-50px, 30px);
+}
+}
+
+.section-title {
+font-size: 48px;
+text-align: center;
+margin-bottom: 60px;
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+}
+
+.about {
+padding: 100px 0;
+background: #1a1a3e;
+}
+
+.about-content {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 60px;
+align-items: center;
+}
+
+.about-text {
+color: #a0a0c0;
+}
+
+.about-text p {
+margin-bottom: 20px;
+font-size: 18px;
+line-height: 1.8;
+}
+
+.skills {
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+margin-top: 30px;
+}
+
+.skill {
+padding: 10px 20px;
+background: rgba(102, 126, 234, 0.2);
+border: 1px solid #667eea;
+border-radius: 25px;
+color: #fff;
+font-size: 14px;
+}
+
+.about-image {
+display: flex;
+justify-content: center;
+}
+
+.image-placeholder {
+width: 300px;
+height: 300px;
+border-radius: 20px;
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+display: flex;
+align-items: center;
+justify-content: center;
+box-shadow: 0 20px 60px rgba(102, 126, 234, 0.4);
+animation: pulse 3s infinite;
+}
+
+@keyframes pulse {
+0%, 100% {
+transform: scale(1);
+}
+50% {
+transform: scale(1.05);
+}
+}
+
+.projects {
+padding: 100px 0;
+background: #0f0f1e;
+}
+
+.projects-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 30px;
+}
+
+.project-card {
+background: #1a1a3e;
+border-radius: 15px;
+overflow: hidden;
+transition: transform 0.3s;
+border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.project-card:hover {
+transform: translateY(-10px);
+}
+
+.project-image {
+height: 200px;
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+position: relative;
+overflow: hidden;
+}
+
+.project-overlay {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: rgba(0, 0, 0, 0.8);
+display: flex;
+align-items: center;
+justify-content: center;
+opacity: 0;
+transition: opacity 0.3s;
+}
+
+.project-card:hover .project-overlay {
+opacity: 1;
+}
+
+.project-link {
+color: #fff;
+text-decoration: none;
+padding: 12px 30px;
+border: 2px solid #fff;
+border-radius: 25px;
+transition: all 0.3s;
+}
+
+.project-link:hover {
+background: #fff;
+color: #0f0f1e;
+}
+
+.project-info {
+padding: 25px;
+}
+
+.project-info h3 {
+color: #fff;
+margin-bottom: 10px;
+font-size: 22px;
+}
+
+.project-info p {
+color: #a0a0c0;
+margin-bottom: 15px;
+}
+
+.project-tags {
+display: flex;
+gap: 10px;
+}
+
+.project-tags span {
+padding: 5px 15px;
+background: rgba(102, 126, 234, 0.2);
+border-radius: 15px;
+font-size: 12px;
+color: #667eea;
+}
+
+.contact {
+padding: 100px 0;
+background: #1a1a3e;
+}
+
+.contact-content {
+display: grid;
+grid-template-columns: 1.5fr 1fr;
+gap: 60px;
+}
+
+.contact-form {
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+
+.form-group input,
+.form-group textarea {
+width: 100%;
+padding: 15px;
+background: rgba(255, 255, 255, 0.05);
+border: 1px solid rgba(255, 255, 255, 0.1);
+border-radius: 10px;
+color: #fff;
+font-size: 16px;
+transition: all 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+outline: none;
+border-color: #667eea;
+background: rgba(255, 255, 255, 0.08);
+}
+
+.contact-info {
+display: flex;
+flex-direction: column;
+gap: 30px;
+}
+
+.info-item h3 {
+color: #667eea;
+margin-bottom: 10px;
+font-size: 18px;
+}
+
+.info-item p {
+color: #a0a0c0;
+font-size: 16px;
+}
+
+.footer {
+padding: 30px 0;
+text-align: center;
+background: #0f0f1e;
+color: #a0a0c0;
+border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 768px) {
+.glitch {
+font-size: 48px;
+}
+
+.subtitle {
+font-size: 18px;
+}
+
+.about-content,
+.contact-content {
+grid-template-columns: 1fr;
+}
+
+.nav-links {
+gap: 15px;
+}
+
+.hero-buttons {
+flex-direction: column;
+align-items: center;
+}
+}
+</style>
+</body>
+</html>
